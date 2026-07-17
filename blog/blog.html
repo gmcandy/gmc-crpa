@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GMC CRPA Blog — UAV Anti-Jamming & GNSS Security Insights</title>
+    <meta name="description" content="Expert articles on UAV GNSS anti-jamming technology, CRPA antenna systems, GPS spoofing defense, and drone navigation security. Technical guides and industry insights from GMC CRPA.">
+    <meta name="keywords" content="UAV anti-jamming blog, drone GNSS security, CRPA technology articles, GPS spoofing defense, UAV navigation blog, anti-jamming antenna guide, drone electromagnetic warfare">
+    <meta property="og:title" content="GMC CRPA Blog — UAV Anti-Jamming & GNSS Security Insights">
+    <meta property="og:description" content="Expert articles on UAV GNSS anti-jamming technology, CRPA antenna systems, and drone navigation security.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gmcandy.github.io/gmc-crpa/blog/blog.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://gmcandy.github.io/gmc-crpa/blog/blog.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --accent: #00d4ff;
+            --accent-dim: #00a8cc;
+            --accent-glow: rgba(0, 212, 255, 0.3);
+            --bg-primary: #050508;
+            --bg-secondary: #0a0a12;
+            --bg-card: #0f0f1a;
+            --bg-glass: rgba(15, 15, 26, 0.85);
+            --text-primary: #ffffff;
+            --text-secondary: #a0a0b8;
+            --text-muted: #606080;
+            --border: rgba(0, 212, 255, 0.15);
+            --border-hover: rgba(0, 212, 255, 0.4);
+            --success: #00ff88;
+            --warning: #ffaa00;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+        nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            padding: 0 4%;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(5, 5, 8, 0.7);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-icon {
+            width: 36px; height: 36px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-dim));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            color: var(--bg-primary);
+        }
+        .logo span { color: var(--accent); }
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px; left: 0;
+            width: 0; height: 2px;
+            background: var(--accent);
+            transition: width 0.3s;
+        }
+        .nav-links a:hover { color: var(--accent); }
+        .nav-links a:hover::after { width: 100%; }
+        .nav-links a.active { color: var(--accent); }
+        .nav-links a.active::after { width: 100%; }
+        .nav-cta {
+            padding: 10px 24px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-dim));
+            color: var(--bg-primary);
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: all 0.3s;
+            box-shadow: 0 0 20px var(--accent-glow);
+        }
+        .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 0 30px var(--accent-glow); }
+        .mobile-menu-btn { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 8px; }
+        .mobile-menu-btn span { width: 24px; height: 2px; background: var(--text-primary); transition: all 0.3s; }
+
+        .blog-header {
+            padding: 140px 6% 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .blog-header .breadcrumb {
+            display: flex; gap: 12px; align-items: center;
+            justify-content: center;
+            margin-bottom: 32px; font-size: 0.85rem; color: var(--text-muted);
+        }
+        .blog-header .breadcrumb a { color: var(--accent); text-decoration: none; }
+        .blog-header .breadcrumb a:hover { text-decoration: underline; }
+        .blog-header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3rem; font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff, var(--accent));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+        }
+        .blog-header p {
+            font-size: 1.15rem; color: var(--text-secondary);
+            max-width: 700px; margin: 0 auto 40px;
+        }
+        .blog-categories {
+            display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+            margin-bottom: 60px;
+        }
+        .blog-categories a {
+            padding: 8px 24px; border: 1px solid var(--border);
+            color: var(--text-secondary); text-decoration: none;
+            border-radius: 8px; font-size: 0.9rem; transition: all 0.3s;
+        }
+        .blog-categories a:hover, .blog-categories a.active {
+            border-color: var(--accent); color: var(--accent);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.1);
+        }
+
+        .blog-grid {
+            padding: 0 6% 80px;
+            max-width: 1200px; margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 32px;
+        }
+        .blog-card {
+            background: var(--bg-card); border: 1px solid var(--border);
+            border-radius: 16px; overflow: hidden;
+            transition: all 0.3s; text-decoration: none; color: inherit;
+            display: flex; flex-direction: column;
+        }
+        .blog-card:hover {
+            border-color: var(--border-hover);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 60px rgba(0, 212, 255, 0.1);
+        }
+        .blog-card .card-header {
+            padding: 28px 28px 16px;
+        }
+        .blog-card .tag {
+            display: inline-block; padding: 4px 14px;
+            border: 1px solid var(--accent); color: var(--accent);
+            border-radius: 20px; font-size: 0.75rem;
+            font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;
+            margin-bottom: 16px;
+        }
+        .blog-card h2 {
+            font-family: 'Orbitron', sans-serif; font-size: 1.35rem;
+            color: var(--text-primary); margin-bottom: 14px; line-height: 1.3;
+        }
+        .blog-card p {
+            font-size: 1rem; color: var(--text-secondary); line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .blog-card .card-meta {
+            display: flex; gap: 16px; align-items: center;
+            font-size: 0.85rem; color: var(--text-muted);
+            padding: 0 28px 28px; margin-top: auto;
+        }
+        .blog-card .read-more {
+            display: flex; align-items: center; gap: 8px;
+            color: var(--accent); font-weight: 600; font-size: 0.95rem;
+            padding: 0 28px 28px;
+        }
+        .blog-card .read-more svg { transition: transform 0.3s; }
+        .blog-card:hover .read-more svg { transform: translateX(4px); }
+
+        .newsletter-section {
+            padding: 80px 6%;
+            max-width: 700px; margin: 0 auto;
+            text-align: center;
+            border-top: 1px solid var(--border);
+        }
+        .newsletter-section h2 {
+            font-family: 'Orbitron', sans-serif; font-size: 1.8rem;
+            margin-bottom: 16px;
+        }
+        .newsletter-section p {
+            color: var(--text-secondary); margin-bottom: 32px; font-size: 1.05rem;
+        }
+        .newsletter-form {
+            display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+        }
+        .newsletter-form input {
+            padding: 14px 24px; border: 1px solid var(--border);
+            background: var(--bg-card); color: var(--text-primary);
+            border-radius: 8px; font-size: 1rem; min-width: 300px;
+            outline: none; transition: border-color 0.3s;
+        }
+        .newsletter-form input:focus { border-color: var(--accent); }
+        .newsletter-form button {
+            padding: 14px 32px; border: none;
+            background: linear-gradient(135deg, var(--accent), var(--accent-dim));
+            color: var(--bg-primary); font-weight: 600;
+            border-radius: 8px; cursor: pointer; font-size: 1rem;
+            transition: all 0.3s; box-shadow: 0 0 20px var(--accent-glow);
+        }
+        .newsletter-form button:hover { transform: translateY(-2px); box-shadow: 0 0 30px var(--accent-glow); }
+
+        footer {
+            background: var(--bg-secondary); padding: 40px 6%;
+            text-align: center; border-top: 1px solid var(--border);
+        }
+        footer p { color: var(--text-muted); font-size: 0.85rem; }
+        footer a { color: var(--accent); text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: flex; }
+            .blog-header h1 { font-size: 2rem; }
+            .blog-header { padding: 120px 4% 40px; }
+            .blog-grid { padding: 0 4% 60px; grid-template-columns: 1fr; }
+            .newsletter-form input { min-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="../index.html" class="logo">
+            <div class="logo-icon">G</div>
+            GMC <span>CRPA</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html#features">Features</a></li>
+            <li><a href="../index.html#technology">Technology</a></li>
+            <li><a href="../products.html">Products</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+        <a href="../index.html#contact" class="nav-cta">Get Quote</a>
+    </nav>
+
+    <header class="blog-header">
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <span>Blog</span>
+        </div>
+        <h1>GMC CRPA Insights</h1>
+        <p>Expert technical articles on UAV GNSS anti-jamming, CRPA antenna technology, GPS spoofing defense, and drone navigation security. Written by the engineers building the next generation of interference-resistant navigation systems.</p>
+        <div class="blog-categories">
+            <a href="#" class="active">All Articles</a>
+            <a href="#">Technical Guides</a>
+            <a href="#">Buyer's Guides</a>
+            <a href="#">Security</a>
+        </div>
+    </header>
+
+    <section class="blog-grid">
+        <a href="post-1-gnss-anti-jamming-guide.html" class="blog-card">
+            <div class="card-header">
+                <span class="tag">Technical Guide</span>
+                <h2>Complete Guide to UAV GNSS Anti-Jamming Technology</h2>
+                <p>A comprehensive technical analysis of GNSS interference threats facing modern UAVs and the advanced countermeasures — from CRPA arrays to adaptive null-steering — that ensure reliable navigation in contested electromagnetic environments.</p>
+            </div>
+            <div class="card-meta">
+                <span>July 15, 2026</span>
+                <span>&middot;</span>
+                <span>12 min read</span>
+            </div>
+            <div class="read-more">
+                Read Article
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+        </a>
+
+        <a href="post-2-crpa-selection-guide.html" class="blog-card">
+            <div class="card-header">
+                <span class="tag">Buyer's Guide</span>
+                <h2>CRPA Anti-Jamming Antenna Selection Guide for UAV Platforms</h2>
+                <p>How to choose the right CRPA configuration for your drone: element count, frequency bands, SWaP constraints, and performance trade-offs. A systematic framework for matching anti-jamming protection to mission requirements.</p>
+            </div>
+            <div class="card-meta">
+                <span>July 12, 2026</span>
+                <span>&middot;</span>
+                <span>10 min read</span>
+            </div>
+            <div class="read-more">
+                Read Article
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+        </a>
+
+        <a href="post-3-gps-spoofing-defense.html" class="blog-card">
+            <div class="card-header">
+                <span class="tag">Security</span>
+                <h2>GPS Spoofing Attacks on Drones: Detection &amp; Defense Strategies</h2>
+                <p>Understanding spoofing vulnerabilities in UAV navigation systems and implementing multi-layer detection and mitigation countermeasures. From CRPA spatial detection to navigation message authentication.</p>
+            </div>
+            <div class="card-meta">
+                <span>July 8, 2026</span>
+                <span>&middot;</span>
+                <span>11 min read</span>
+            </div>
+            <div class="read-more">
+                Read Article
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+        </a>
+    </section>
+
+    <section class="newsletter-section">
+        <h2>Stay Updated</h2>
+        <p>Get the latest technical insights on UAV anti-jamming technology delivered to your inbox. No spam, just engineering expertise.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing! We will be in touch.');">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GMC CRPA. All rights reserved. | <a href="../index.html">Back to Homepage</a> | <a href="../products.html">Products</a></p>
+    </footer>
+</body>
+</html>
