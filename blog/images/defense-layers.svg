@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="420" viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050508"/><stop offset="100%" stop-color="#0f0f1a"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1a"/><stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="420" fill="url(#bg)" rx="16"/>
+  <text x="450" y="40" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#00d4ff">Multi-Layer UAV GNSS Defense Architecture</text>
+  
+  <!-- Layers stacked vertically -->
+  <rect x="80" y="65" width="740" height="55" fill="url(#box)" stroke="#ff4444" stroke-width="1.5" rx="8"/>
+  <text x="120" y="100" font-family="Arial" font-size="13" font-weight="bold" fill="#ff4444">Layer 1: Threat Environment</text>
+  <text x="450" y="90" font-family="Arial" font-size="10" fill="#a0a0b8">Jamming (CW, Noise, Chirp, Pulse) | Spoofing (Meaconing, Generator, Overlay, Network)</text>
+  <text x="450" y="108" font-family="Arial" font-size="10" fill="#a0a0b8">Attacker: Portable SDR, Commercial Jammers, Military EW Systems</text>
+  
+  <rect x="80" y="130" width="740" height="55" fill="url(#box)" stroke="#00d4ff" stroke-width="1.5" rx="8"/>
+  <text x="120" y="165" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4ff">Layer 2: Spatial Defense (CRPA Array)</text>
+  <text x="450" y="155" font-family="Arial" font-size="10" fill="#a0a0b8">4-9 Element Array | DOA Estimation (MUSIC) | Null-Steering (MVDR/LMS/RLS)</text>
+  <text x="450" y="173" font-family="Arial" font-size="10" fill="#a0a0b8">Spoofing Detection via Spatial Correlation | 30-60 dB Suppression | &lt;1s Detection</text>
+  
+  <rect x="80" y="195" width="740" height="55" fill="url(#box)" stroke="#00d4ff" stroke-width="1.5" rx="8"/>
+  <text x="120" y="230" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4ff">Layer 3: Signal Processing Defense</text>
+  <text x="450" y="220" font-family="Arial" font-size="10" fill="#a0a0b8">RF Filtering (SAW/BAW) | AGC Monitoring | Signal Quality Monitoring (CMC, DPR/DCP)</text>
+  <text x="450" y="238" font-family="Arial" font-size="10" fill="#a0a0b8">Code-Minus-Carrier Anomaly Detection | Automatic Gain Control Analysis | 2-5s Detection</text>
+  
+  <rect x="80" y="260" width="740" height="55" fill="url(#box)" stroke="#00d4ff" stroke-width="1.5" rx="8"/>
+  <text x="120" y="295" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4ff">Layer 4: Navigation Consistency Defense</text>
+  <text x="450" y="285" font-family="Arial" font-size="10" fill="#a0a0b8">INS/GNSS Tight Integration | Barometric Altitude Cross-Check | Visual Odometry Validation</text>
+  <text x="450" y="303" font-family="Arial" font-size="10" fill="#a0a0b8">Multi-Constellation Consistency | Mission Profile Anomaly Detection | 2-5s Detection</text>
+  
+  <rect x="80" y="325" width="740" height="55" fill="url(#box)" stroke="#00ff88" stroke-width="1.5" rx="8"/>
+  <text x="120" y="360" font-family="Arial" font-size="13" font-weight="bold" fill="#00ff88">Layer 5: Cryptographic Defense (Future)</text>
+  <text x="450" y="350" font-family="Arial" font-size="10" fill="#a0a0b8">Galileo OSNMA (ECDSA Signature) | GPS Chimera (Watermarked Codes) | Navigation Message Auth</text>
+  <text x="450" y="368" font-family="Arial" font-size="10" fill="#a0a0b8">Direct Spoofing Detection at Message Level | Requires Key Distribution | 30-60s Verification</text>
+  
+  <!-- Shield icon on right -->
+  <rect x="830" y="65" width="50" height="315" fill="#0a0a12" stroke="#00d4ff" stroke-width="1" rx="6"/>
+  <text x="855" y="95" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#00d4ff">UAV</text>
+  <text x="855" y="215" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8" transform="rotate(-90, 855, 215)">PROTECTED PLATFORM</text>
+  <text x="855" y="355" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#00ff88">SECURE</text>
+  
+  <!-- Arrows showing flow -->
+  <defs>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L0,8 L7,4 z" fill="#00d4ff"/></marker>
+  </defs>
+  <line x1="40" y1="92" x2="75" y2="92" stroke="#ff4444" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="40" y1="157" x2="75" y2="157" stroke="#00d4ff" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="40" y1="222" x2="75" y2="222" stroke="#00d4ff" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="40" y1="287" x2="75" y2="287" stroke="#00d4ff" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="40" y1="352" x2="75" y2="352" stroke="#00ff88" stroke-width="2" marker-end="url(#ar)"/>
+  
+  <text x="20" y="95" font-family="Arial" font-size="9" fill="#ff4444">Threat</text>
+  <text x="20" y="160" font-family="Arial" font-size="9" fill="#00d4ff">Filter</text>
+  <text x="20" y="225" font-family="Arial" font-size="9" fill="#00d4ff">Filter</text>
+  <text x="20" y="290" font-family="Arial" font-size="9" fill="#00d4ff">Check</text>
+  <text x="20" y="355" font-family="Arial" font-size="9" fill="#00ff88">Verify</text>
+</svg>

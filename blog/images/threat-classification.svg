@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="520" viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050508"/><stop offset="100%" stop-color="#0f0f1a"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1a"/><stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)" rx="16"/>
+  <text x="450" y="40" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#00d4ff">GNSS Interference Threat Classification</text>
+  
+  <!-- Root Node -->
+  <rect x="350" y="65" width="200" height="40" fill="#1a1a2e" stroke="#00d4ff" stroke-width="2" rx="8"/>
+  <text x="450" y="90" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#ffffff">GNSS Interference</text>
+  
+  <!-- Two Main Branches -->
+  <line x1="450" y1="105" x2="450" y2="130" stroke="#a0a0b8" stroke-width="2"/>
+  <line x1="250" y1="130" x2="650" y2="130" stroke="#a0a0b8" stroke-width="2"/>
+  <line x1="250" y1="130" x2="250" y2="155" stroke="#a0a0b8" stroke-width="2"/>
+  <line x1="650" y1="130" x2="650" y2="155" stroke="#a0a0b8" stroke-width="2"/>
+  
+  <!-- Jamming Branch -->
+  <rect x="150" y="155" width="200" height="40" fill="#ff4444" fill-opacity="0.15" stroke="#ff4444" stroke-width="2" rx="8"/>
+  <text x="250" y="180" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#ff4444">Jamming (Denial)</text>
+  
+  <!-- Spoofing Branch -->
+  <rect x="550" y="155" width="200" height="40" fill="#ffaa00" fill-opacity="0.15" stroke="#ffaa00" stroke-width="2" rx="8"/>
+  <text x="650" y="180" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#ffaa00">Spoofing (Deception)</text>
+  
+  <!-- Jamming Sub-categories -->
+  <line x1="250" y1="195" x2="250" y2="220" stroke="#ff4444" stroke-width="1.5"/>
+  <line x1="100" y1="220" x2="400" y2="220" stroke="#ff4444" stroke-width="1.5"/>
+  
+  <line x1="100" y1="220" x2="100" y2="245" stroke="#ff4444" stroke-width="1.5"/>
+  <line x1="200" y1="220" x2="200" y2="245" stroke="#ff4444" stroke-width="1.5"/>
+  <line x1="300" y1="220" x2="300" y2="245" stroke="#ff4444" stroke-width="1.5"/>
+  <line x1="400" y1="220" x2="400" y2="245" stroke="#ff4444" stroke-width="1.5"/>
+  
+  <rect x="25" y="245" width="150" height="55" fill="url(#box)" stroke="#ff4444" stroke-width="1" rx="6"/>
+  <text x="100" y="265" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#ffffff">CW Jamming</text>
+  <text x="100" y="285" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Single-tone carrier</text>
+  <text x="100" y="298" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">J/S: 10-30 dB</text>
+  
+  <rect x="125" y="245" width="150" height="55" fill="url(#box)" stroke="#ff4444" stroke-width="1" rx="6"/>
+  <text x="200" y="265" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#ffffff">Noise Jamming</text>
+  <text x="200" y="285" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Broadband noise</text>
+  <text x="200" y="298" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">J/S: 20-50 dB</text>
+  
+  <rect x="225" y="245" width="150" height="55" fill="url(#box)" stroke="#ff4444" stroke-width="1" rx="6"/>
+  <text x="300" y="265" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#ffffff">Chirp Jamming</text>
+  <text x="300" y="285" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Freq-sweeping</text>
+  <text x="300" y="298" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">J/S: 30-60 dB</text>
+  
+  <rect x="325" y="245" width="150" height="55" fill="url(#box)" stroke="#ff4444" stroke-width="1" rx="6"/>
+  <text x="400" y="265" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#ffffff">Pulse Jamming</text>
+  <text x="400" y="285" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">High-power bursts</text>
+  <text x="400" y="298" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">J/S: 40-70 dB</text>
+  
+  <!-- Spoofing Sub-categories -->
+  <line x1="650" y1="195" x2="650" y2="220" stroke="#ffaa00" stroke-width="1.5"/>
+  <line x1="500" y1="220" x2="800" y2="220" stroke="#ffaa00" stroke-width="1.5"/>
+  
+  <line x1="500" y1="220" x2="500" y2="245" stroke="#ffaa00" stroke-width="1.5"/>
+  <line x1="600" y1="220" x2="600" y2="245" stroke="#ffaa00" stroke-width="1.5"/>
+  <line x1="700" y1="220" x2="700" y2="245" stroke="#ffaa00" stroke-width="1.5"/>
+  <line x1="800" y1="220" x2="800" y2="245" stroke="#ffaa00" stroke-width="1.5"/>
+  
+  <rect x="425" y="245" width="150" height="55" fill="url(#box)" stroke="#ffaa00" stroke-width="1" rx="6"/>
+  <text x="500" y="265" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#ffffff">Meaconing</text>
+  <text x="500" y="285" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Record & rebroadcast</text>
+  <text x="500" y="298" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Position shift</text>
+  
+  <rect x="525" y="245" width="150" height="55" fill="url(#box)" stroke="#ffaa00" stroke-width="1" rx="6"/>
+  <text x="600" y="265" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#ffffff">Generator Spoofing</text>
+  <text x="600" y="285" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">SDR synthetic signals</text>
+  <text x="600" y="298" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Arbitrary manipulation</text>
+  
+  <rect x="625" y="245" width="150" height="55" fill="url(#box)" stroke="#ffaa00" stroke-width="1" rx="6"/>
+  <text x="700" y="265" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#ffffff">Overlay Attack</text>
+  <text x="700" y="285" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Superimpose fake over real</text>
+  <text x="700" y="298" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Gradual pull</text>
+  
+  <rect x="725" y="245" width="150" height="55" fill="url(#box)" stroke="#ffaa00" stroke-width="1" rx="6"/>
+  <text x="800" y="265" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#ffffff">Network Spoofing</text>
+  <text x="800" y="285" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Full constellation spoof</text>
+  <text x="800" y="298" text-anchor="middle" font-family="Arial" font-size="9" fill="#a0a0b8">Complete takeover</text>
+  
+  <!-- Defense Methods Section -->
+  <text x="450" y="350" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#00d4ff">Countermeasures by Threat Type</text>
+  
+  <rect x="40" y="370" width="400" height="130" fill="url(#box)" stroke="#ff4444" stroke-width="1" rx="8"/>
+  <text x="240" y="395" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#ff4444">Anti-Jamming Defense</text>
+  <text x="60" y="420" font-family="Arial" font-size="10" fill="#a0a0b8">CRPA Null-Steering</text>
+  <text x="60" y="440" font-family="Arial" font-size="10" fill="#a0a0b8">Adaptive Filtering (LMS/RLS)</text>
+  <text x="60" y="460" font-family="Arial" font-size="10" fill="#a0a0b8">Multi-Constellation Resilience</text>
+  <text x="250" y="420" font-family="Arial" font-size="10" fill="#a0a0b8">RF Front-End Filtering</text>
+  <text x="250" y="440" font-family="Arial" font-size="10" fill="#a0a0b8">INS/GNSS Tight Integration</text>
+  <text x="250" y="460" font-family="Arial" font-size="10" fill="#a0a0b8">Power-Based Detection</text>
+  <text x="60" y="485" font-family="Arial" font-size="10" fill="#00ff88">Suppression: 30-60 dB</text>
+  
+  <rect x="460" y="370" width="400" height="130" fill="url(#box)" stroke="#ffaa00" stroke-width="1" rx="8"/>
+  <text x="660" y="395" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#ffaa00">Anti-Spoofing Defense</text>
+  <text x="480" y="420" font-family="Arial" font-size="10" fill="#a0a0b8">CRPA DOA Consistency</text>
+  <text x="480" y="440" font-family="Arial" font-size="10" fill="#a0a0b8">Signal Quality Monitoring (SQM)</text>
+  <text x="480" y="460" font-family="Arial" font-size="10" fill="#a0a0b8">Navigation Message Auth (NMA)</text>
+  <text x="670" y="420" font-family="Arial" font-size="10" fill="#a0a0b8">INS/GNSS Cross-Validation</text>
+  <text x="670" y="440" font-family="Arial" font-size="10" fill="#a0a0b8">Multi-Sensor Fusion</text>
+  <text x="670" y="460" font-family="Arial" font-size="10" fill="#a0a0b8">Visual/Barometric Consistency</text>
+  <text x="480" y="485" font-family="Arial" font-size="10" fill="#00ff88">Detection: >95% Probability</text>
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="400" viewBox="0 0 900 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050508"/><stop offset="100%" stop-color="#0f0f1a"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1a"/><stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="400" fill="url(#bg)" rx="16"/>
+  <text x="450" y="40" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#00d4ff">CRPA Anti-Jamming System Architecture</text>
+  <rect x="40" y="80" width="160" height="240" fill="url(#box)" stroke="#00d4ff" stroke-width="1.5" rx="12"/>
+  <text x="120" y="110" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4ff">Antenna Array</text>
+  <circle cx="85" cy="150" r="18" fill="#0a0a12" stroke="#00d4ff" stroke-width="2"/>
+  <text x="85" y="155" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">E1</text>
+  <circle cx="155" cy="150" r="18" fill="#0a0a12" stroke="#00d4ff" stroke-width="2"/>
+  <text x="155" y="155" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">E2</text>
+  <circle cx="85" cy="210" r="18" fill="#0a0a12" stroke="#00d4ff" stroke-width="2"/>
+  <text x="85" y="215" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">E3</text>
+  <circle cx="155" cy="210" r="18" fill="#0a0a12" stroke="#00d4ff" stroke-width="2"/>
+  <text x="155" y="215" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">E4</text>
+  <text x="25" y="125" font-family="Arial" font-size="9" fill="#ff4444">Jammer</text>
+  <line x1="20" y1="130" x2="55" y2="150" stroke="#ff4444" stroke-width="2" stroke-dasharray="4,2"/>
+  <line x1="20" y1="200" x2="55" y2="210" stroke="#ff4444" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="120" y="55" text-anchor="middle" font-family="Arial" font-size="9" fill="#00ff88">GNSS Signals</text>
+  <line x1="120" y1="60" x2="120" y2="125" stroke="#00ff88" stroke-width="2" marker-end="url(#ag)"/>
+  <rect x="260" y="110" width="150" height="180" fill="url(#box)" stroke="#00d4ff" stroke-width="1.5" rx="12"/>
+  <text x="335" y="140" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4ff">RF Front-End</text>
+  <text x="335" y="170" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">LNA</text>
+  <text x="335" y="195" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Mixer</text>
+  <text x="335" y="220" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">ADC</text>
+  <text x="335" y="245" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">AGC</text>
+  <text x="335" y="270" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Anti-Aliasing</text>
+  <rect x="470" y="90" width="170" height="220" fill="url(#box)" stroke="#00d4ff" stroke-width="2" rx="12"/>
+  <text x="555" y="120" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4ff">Digital Beamformer</text>
+  <text x="555" y="155" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">MVDR Algorithm</text>
+  <text x="555" y="180" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Weight Computation</text>
+  <text x="555" y="205" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Null-Steering</text>
+  <text x="555" y="230" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">DOA Estimation</text>
+  <text x="555" y="255" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Spoofing Detection</text>
+  <text x="555" y="280" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">FPGA / ASIC</text>
+  <rect x="700" y="120" width="160" height="160" fill="url(#box)" stroke="#00d4ff" stroke-width="1.5" rx="12"/>
+  <text x="780" y="150" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#00d4ff">GNSS Receiver</text>
+  <text x="780" y="180" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Signal Acquisition</text>
+  <text x="780" y="205" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Tracking Loops</text>
+  <text x="780" y="230" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Navigation Solution</text>
+  <text x="780" y="255" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">PVT Output</text>
+  <defs>
+    <marker id="ab" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#00d4ff"/></marker>
+    <marker id="ag" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#00ff88"/></marker>
+  </defs>
+  <line x1="200" y1="170" x2="250" y2="170" stroke="#00d4ff" stroke-width="2" marker-end="url(#ab)"/>
+  <line x1="410" y1="190" x2="460" y2="190" stroke="#00d4ff" stroke-width="2" marker-end="url(#ab)"/>
+  <line x1="640" y1="190" x2="690" y2="190" stroke="#00d4ff" stroke-width="2" marker-end="url(#ab)"/>
+  <line x1="860" y1="190" x2="890" y2="190" stroke="#00ff88" stroke-width="2" marker-end="url(#ag)"/>
+  <text x="895" y="195" font-family="Arial" font-size="10" fill="#00ff88">Position</text>
+  <text x="555" y="340" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#00ff88">30-60 dB Jamming Suppression</text>
+  <text x="555" y="360" text-anchor="middle" font-family="Arial" font-size="11" fill="#a0a0b8">Adaptive Null-Steering in Real-Time</text>
+  <rect x="40" y="340" width="12" height="12" fill="#ff4444" rx="2"/>
+  <text x="58" y="351" font-family="Arial" font-size="10" fill="#a0a0b8">Jamming Signal</text>
+  <rect x="150" y="340" width="12" height="12" fill="#00ff88" rx="2"/>
+  <text x="168" y="351" font-family="Arial" font-size="10" fill="#a0a0b8">Authentic GNSS</text>
+  <rect x="280" y="340" width="12" height="12" fill="#00d4ff" rx="2"/>
+  <text x="298" y="351" font-family="Arial" font-size="10" fill="#a0a0b8">Data Flow</text>
+</svg>
